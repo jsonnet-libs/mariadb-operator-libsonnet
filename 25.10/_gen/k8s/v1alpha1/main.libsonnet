@@ -1,0 +1,15 @@
+{
+  local d = (import 'doc-util/main.libsonnet'),
+  '#':: d.pkg(name='v1alpha1', url='', help=''),
+  backup: (import 'backup.libsonnet'),
+  connection: (import 'connection.libsonnet'),
+  database: (import 'database.libsonnet'),
+  externalMariaDB: (import 'externalMariaDB.libsonnet'),
+  grant: (import 'grant.libsonnet'),
+  mariaDB: (import 'mariaDB.libsonnet'),
+  maxScale: (import 'maxScale.libsonnet'),
+  physicalBackup: (import 'physicalBackup.libsonnet'),
+  restore: (import 'restore.libsonnet'),
+  sqlJob: (import 'sqlJob.libsonnet'),
+  user: (import 'user.libsonnet'),
+}
